@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tushar Bajaj | DevOps Engineer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">TB</a>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Available for opportunities
+                </div>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="highlight">Tushar Bajaj</span>
+                </h1>
+                <h2 class="hero-subtitle">DevOps Engineer</h2>
+                <p class="hero-description">
+                    Transforming infrastructure into code. Specializing in CI/CD automation,
+                    containerization, and observability platforms that reduce deployment errors by 50%
+                    and accelerate release cycles.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View My Work</span>
+                        <i class="fas fa-arrow-down"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/tushar-bajaj-76a23a193/" target="_blank" class="btn btn-secondary">
+                        <i class="fab fa-linkedin"></i>
+                        LinkedIn
+                    </a>
+                </div>
+                <div class="scroll-indicator">
+                    <div class="mouse">
+                        <div class="wheel"></div>
+                    </div>
+                    <p>Scroll to explore</p>
+                </div>
+            </div>
+            <div class="hero-terminal">
+                <div class="terminal-header">
+                    <div class="terminal-dot red"></div>
+                    <div class="terminal-dot yellow"></div>
+                    <div class="terminal-dot green"></div>
+                    <span class="terminal-title">tushar@devops:~</span>
+                </div>
+                <div class="terminal-body">
+                    <p><span class="cmd">$ git clone github.com/tushar-bajaj/portfolio</span></p>
+                    <p><span class="success">Cloning repository...</span></p>
+                    <p><span class="success">Repository cloned successfully!</span></p>
+                    <p><span class="cmd">$ whoami</span></p>
+                    <p><span class="output">Tushar Bajaj | Systems Engineer</span></p>
+                    <p><span class="cmd">$ cat skills.json</span></p>
+                    <div class="terminal-output">
+                        <span class="json-key">"devops":</span> true,
+                        <span class="json-key">"ci_cd":</span> true,
+                        <span class="json-key">"containerization":</span> true,
+                        <span class="json-key">"observability":</span> true
+                    </div>
+                    <p class="cursor-blink">_</p>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-line"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About <span class="accent">Me</span></h2>
+            <div class="about-content">
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-user-astronaut"></i>
+                    </div>
+                    <h3>Who I Am</h3>
+                    <p>
+                        A passionate DevOps Engineer with hands-on experience in automation,
+                        CI/CD pipelines, and infrastructure monitoring. Currently working at Tata
+                        Consultancy Services, where I've successfully modernized legacy build
+                        workflows and implemented centralized logging platforms.
+                    </p>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-number">3+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">50%</span>
+                            <span class="stat-label">Reduced Deployment Errors</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">30%</span>
+                            <span class="stat-label">Faster Release Cycles</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">40%</span>
+                            <span class="stat-label">BAU Automation Savings</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Education</h3>
+                    <div class="education-item">
+                        <span class="edu-school">ADGITM, GGSIPU</span>
+                        <span class="edu-degree">B.Tech in Information Technology</span>
+                        <span class="edu-year">2019 - 2023</span>
+                        <span class="edu-cgpa">CGPA: 8.93</span>
+                    </div>
+                    <div class="education-item">
+                        <span class="edu-school">Vidya Mandir Public School</span>
+                        <span class="edu-degree">Senior Secondary</span>
+                        <span class="edu-year">2018</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title">Technical <span class="accent">Skills</span></h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-code"></i>
+                        <h3>Programming & Scripting</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Bash/Shell</span>
+                        <span class="skill-tag">Java</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-rocket"></i>
+                        <h3>CI/CD & DevOps</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Jenkins</span>
+                        <span class="skill-tag">Git/GitHub</span>
+                        <span class="skill-tag">Jenkinsfile</span>
+                        <span class="skill-tag">Maven</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-container"></i>
+                        <h3>Containerization</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Docker Compose</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>Monitoring & Logging</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Elasticsearch</span>
+                        <span class="skill-tag">Logstash</span>
+                        <span class="skill-tag">Kibana</span>
+                        <span class="skill-tag">Filebeat</span>
+                        <span class="skill-tag">Prometheus</span>
+                        <span class="skill-tag">Grafana</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Build & Quality</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">SonarQube</span>
+                        <span class="skill-tag">JUnit</span>
+                        <span class="skill-tag">JFrog Artifactory</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <i class="fas fa-server"></i>
+                        <h3>Operating Systems</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Linux</span>
+                        <span class="skill-tag">Ubuntu</span>
+                        <span class="skill-tag">RHEL</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title">Professional <span class="accent">Experience</span></h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Tata Consultancy Services (TCS)</h3>
+                            <span class="timeline-date">Oct 2023 - Present</span>
+                        </div>
+                        <h4 class="timeline-role">Systems Engineer</h4>
+                        <p class="timeline-location">Gurugram, India</p>
+                        <ul class="timeline-list">
+                            <li>Worked on CI/CD automation and build pipelines using Jenkins for Java-based applications</li>
+                            <li>Containerized backend applications using Docker to standardize deployment environments</li>
+                            <li>Implemented centralized logging using the Elastic Stack (ELK) for application and system logs</li>
+                            <li>Integrated code quality checks and artifact management into CI pipelines</li>
+                            <li>Automated routine operational and BAU tasks using Python and shell scripting</li>
+                            <li>Supported on-prem deployments and assisted teams with build, deployment, and log-related issues</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Nagarro</h3>
+                            <span class="timeline-date">Mar 2023 - Oct 2023</span>
+                        </div>
+                        <h4 class="timeline-role">DevOps Trainee</h4>
+                        <p class="timeline-location">Gurugram, India</p>
+                        <ul class="timeline-list">
+                            <li>Trained on DevOps fundamentals including CI/CD, containerization, monitoring, and Linux</li>
+                            <li>Worked on a live monitoring project using Prometheus and Grafana during training</li>
+                            <li>Gained hands-on exposure to Jenkins, Docker, Git, and infrastructure monitoring tools</li>
+                            <li>Collaborated in team-based environments following production-like workflows</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Centralized Logging & Observability Platform</h3>
+                    <p class="project-tech">Elasticsearch · Logstash · Kibana · Filebeat · Linux</p>
+                    <p class="project-description">
+                        Implemented centralized logging for on-prem servers. Aggregated application,
+                        system, and custom log formats into a single searchable platform. Engineered
+                        Elasticsearch mappings and scripted fields to optimize data searchability.
+                    </p>
+                    <div class="project-impact">
+                        <span class="impact-badge">
+                            <i class="fas fa-tachometer-alt"></i>
+                            Reduced incident resolution time by <strong>60%</strong>
+                        </span>
+                    </div>
+                    <ul class="project-features">
+                        <li><i class="fas fa-check"></i> Aggregated multi-format logs into unified platform</li>
+                        <li><i class="fas fa-check"></i> Engineered Elasticsearch mappings for optimized search</li>
+                        <li><i class="fas fa-check"></i> Developed Kibana dashboards for operational insights</li>
+                    </ul>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>CI/CD Modernization & Containerized Deployments</h3>
+                    <p class="project-tech">Jenkins · Git · Docker · Maven · Linux</p>
+                    <p class="project-description">
+                        Modernized legacy build and deployment workflows by implementing Jenkins
+                        pipelines using Jenkinsfile. Migrated to Git-based workflows for better
+                        traceability and collaboration.
+                    </p>
+                    <div class="project-impact">
+                        <span class="impact-badge">
+                            <i class="fas fa-bolt"></i>
+                            <strong>50%</strong> fewer deployment errors
+                        </span>
+                        <span class="impact-badge">
+                            <i class="fas fa-rocket"></i>
+                            <strong>30%</strong> faster release cycles
+                        </span>
+                    </div>
+                    <ul class="project-features">
+                        <li><i class="fas fa-check"></i> Implemented Jenkins pipelines with Jenkinsfile</li>
+                        <li><i class="fas fa-check"></i> Containerized Java applications for consistent deployments</li>
+                        <li><i class="fas fa-check"></i> Integrated build, test, quality checks, and deployment</li>
+                    </ul>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-code-branch"></i>
+                    </div>
+                    <h3>Code Quality & Artifact Repository Integration</h3>
+                    <p class="project-tech">SonarQube · Artifactory · Jenkins · Maven</p>
+                    <p class="project-description">
+                        Integrated SonarQube into CI pipelines to enforce code quality and security
+                        standards. Introduced JFrog Artifactory for centralized artifact storage.
+                    </p>
+                    <div class="project-impact">
+                        <span class="impact-badge">
+                            <i class="fas fa-shield-alt"></i>
+                            <strong>30%</strong> fewer dependency failures
+                        </span>
+                    </div>
+                    <ul class="project-features">
+                        <li><i class="fas fa-check"></i> Enforced code quality and security standards via SonarQube</li>
+                        <li><i class="fas fa-check"></i> Centralized artifact storage and version management</li>
+                        <li><i class="fas fa-check"></i> Improved build traceability</li>
+                    </ul>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>Operational Automation (BAU Support)</h3>
+                    <p class="project-tech">Python · Bash · Linux</p>
+                    <p class="project-description">
+                        Automated routine operational and sanity-check tasks. Implemented service
+                        health checks and basic system validations for on-prem infrastructure.
+                    </p>
+                    <div class="project-impact">
+                        <span class="impact-badge">
+                            <i class="fas fa-clock"></i>
+                            <strong>40%</strong> reduced manual BAU effort
+                        </span>
+                    </div>
+                    <ul class="project-features">
+                        <li><i class="fas fa-check"></i> Automated operational sanity-check tasks</li>
+                        <li><i class="fas fa-check"></i> Implemented service health checks</li>
+                        <li><i class="fas fa-check"></i> Basic system validations</li>
+                    </ul>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-chart-area"></i>
+                    </div>
+                    <h3>Monitoring & Alerting System</h3>
+                    <p class="project-tech">Prometheus · Grafana · Blackbox Exporter · Node Exporter · Jira</p>
+                    <p class="project-description">
+                        Implemented infrastructure monitoring using Prometheus and Grafana. Configured
+                        exporters for comprehensive system and endpoint metrics with Jira integration.
+                    </p>
+                    <ul class="project-features">
+                        <li><i class="fas fa-check"></i> Monitored CPU, memory, disk usage, and service availability</li>
+                        <li><i class="fas fa-check"></i> Configured Node Exporter and Blackbox Exporter</li>
+                        <li><i class="fas fa-check"></i> Built comprehensive dashboards for infrastructure visibility</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section">
+        <div class="container">
+            <h2 class="section-title">Certifications & <span class="accent">Achievements</span></h2>
+            <div class="certifications-grid">
+                <div class="certification-card">
+                    <div class="cert-icon">
+                        <i class="fab fa-microsoft"></i>
+                    </div>
+                    <h3>Azure Fundamentals</h3>
+                    <p class="cert-badge">AZ-900</p>
+                    <p class="cert-description">Microsoft Certified cloud fundamentals credential</p>
+                    <a href="https://learn.microsoft.com/api/credentials/share/en-us/TusharBajaj-7968/40FDCF78D85267AF?sharingId=D26D78B11C563A18" target="_blank" class="cert-link">
+                        View Credential <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+                <div class="certification-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>GATE Qualified</h3>
+                    <p class="cert-badge">CSE 2023, 2025</p>
+                    <p class="cert-description">Computer Science and Engineering</p>
+                </div>
+                <div class="certification-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>GATE Qualified</h3>
+                    <p class="cert-badge">DA 2025</p>
+                    <p class="cert-description">Data Science & Artificial Intelligence</p>
+                </div>
+                <div class="certification-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>On-the-Spot Award</h3>
+                    <p class="cert-badge">TCS</p>
+                    <p class="cert-description">Recognized for outstanding performance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Languages Section -->
+    <section class="section section-dark">
+        <div class="container">
+            <h2 class="section-title">Languages</h2>
+            <div class="languages-list">
+                <div class="language-item">
+                    <i class="fas fa-globe"></i>
+                    <span>English</span>
+                </div>
+                <div class="language-item">
+                    <i class="fas fa-language"></i>
+                    <span>Hindi</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p class="contact-intro">Let's connect and discuss how we can work together!</p>
+                    <div class="contact-items">
+                        <a href="mailto:tusharbajaj200153@gmail.com" class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Email</span>
+                                <span class="contact-value">tusharbajaj200153@gmail.com</span>
+                            </div>
+                        </a>
+                        <a href="tel:+918744882662" class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Phone</span>
+                                <span class="contact-value">+91 8744882662</span>
+                            </div>
+                        </a>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Location</span>
+                                <span class="contact-value">Faridabad, 121003, India</span>
+                            </div>
+                        </div>
+                        <a href="https://www.linkedin.com/in/tushar-bajaj-76a23a193/" target="_blank" class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-linkedin"></i>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">LinkedIn</span>
+                                <span class="contact-value">linkedin.com/in/tushar-bajaj-76a23a193</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/tushar-bajaj-76a23a193/" target="_blank" class="social-btn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:tusharbajaj200153@gmail.com" class="social-btn">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="tel:+918744882662" class="social-btn">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Tushar Bajaj. Built with <i class="fas fa-heart"></i> and coffee.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
